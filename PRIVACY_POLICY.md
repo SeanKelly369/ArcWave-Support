@@ -1,56 +1,42 @@
-# Privacy Policy for ArcWave
+# ArcWave privacy policy
 
-**Effective Date:** October 4, 2026
+**Effective 16 December 2026**
 
-ArcWave ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how ArcWave handles your information when you use our mobile application on **iOS** and **Android** platforms, as well as related services.
+Sean Kelly develops ArcWave for Android, iPhone and iPad. You can play local audio without an ArcWave account or an internet connection. ArcWave does not upload your personal library, playlists, bookmarks or listening history to the developer.
 
----
+## Files and listening activity
 
-## 1. Information We Do Not Collect
-**ArcWave is built with privacy as a core principle.**
-- **No Personal Data Collection:** We do not collect, store, or share any personal information (such as your name, email address, phone number, or account credentials).
-- **Local Audio Files & Library:** All audio files, audiobooks, playlists, bookmarks, and playback positions are stored and processed **locally on your device**. We never upload, view, or access your personal music library or private files.
-- **No Analytics Tracking:** We do not track your app usage, listening habits, or personal activities within the app.
+- **Imports.** On Android, ArcWave copies files you choose with the system picker into app storage and scans that folder. On iOS, ArcWave can import files from Files and read audio in its Documents and Downloads folders. If you choose a file from iCloud Drive or another cloud provider, that provider may download it to your device.
+- **Your library.** ArcWave stores playlists, track details, artwork, bookmarks, recently played tracks, playback positions and preferences locally. You can choose an image for a cover using the system picker.
+- **EPUB narration.** ArcWave uses your device’s text-to-speech engine to read chapter text aloud. It saves the text and generated audio locally so you can change narrators and regenerate chapters. Android offers installed voices that work offline. The speech engine and any voice downloads are subject to the provider’s privacy practices.
+- **Playback controls.** ArcWave uses background playback and system media controls. Track titles, artwork and progress may appear on the lock screen, in notifications and on home screen widgets.
 
----
+## Online catalogues and audio
 
-## 2. Platform-Specific Permissions & Data Usage
+Opening a catalogue in **Discover Resources** can request a list of books before you search. When you search, ArcWave sends the title or author terms you enter to the selected service, [LibriVox](https://librivox.org/) or [Internet Archive](https://archive.org/).
 
-### iOS App
-If you use ArcWave on iOS, the app requests specific system permissions solely to deliver core audio playback functionality:
-- **Files App & iCloud (`UIFileSharingEnabled` & iCloud Containers):** Allows you to import audio files into ArcWave via the iOS Files app or your private iCloud container. Files remain entirely under your control.
-- **Photo Library Access (`NSPhotoLibraryUsageDescription`):** Requested only when you choose to set custom artwork for your tracks or playlists. Photos are selected locally and never transmitted to any server.
-- **Background Audio (`UIBackgroundModes`):** Used strictly to maintain uninterrupted audio playback and lock screen controls when the app runs in the background.
+Selecting a book can request its details, cover and chapter files. Android streams the audio. iOS downloads it for offline playback. The catalogue and any servers providing the files receive your IP address and the requests for the items you access. These requests can reveal which books you browse or listen to.
 
-### Android App
-If you use ArcWave on Android, the app requests specific permissions solely for local media playback:
-- **Local Storage & Media Scanning (`MediaStore`):** Automatically discovers audio files across your device's local directories (`Download`, `Music`, `Podcasts`, `Audiobooks`, `Documents`) to build your local playback library.
-- **Foreground Services & Media Sessions:** Used to power lock screen controls, notification playback controls, and seamless background audio playback.
-- **Audio Effects & Amplification:** Uses hardware audio APIs (`LoudnessEnhancer`, `DynamicsProcessing`) locally on-device to deliver high-fidelity volume boost and pitch correction.
+Other links in Discover open external websites. Each service handles requests under its own privacy practices. You can use local files without opening these services.
 
----
+## Advertising and analytics
 
-## 3. Third-Party Services (Advertising)
-To support the free version of ArcWave, the application may display standard banner advertisements provided by **Google AdMob**.
-- **AdMob SDK:** Google AdMob may use device identifiers (such as Advertising ID on Android or IDFA on iOS) and standard diagnostic or usage data to serve personalized or non-personalized ads in accordance with [Google's Privacy Policy](https://policies.google.com/privacy) and respective platform guidelines (Apple App Store / Google Play).
-- You can manage ad personalization and tracking settings directly through your device's system settings.
+The release builds of ArcWave 1.0.32 for iOS and 1.0.17 for Android contain no banner ads or third-party analytics. The Android release build excludes Google AdMob.
 
----
+Android 1.0.16 and some earlier versions include AdMob. Android debug builds use it for test ads. Google may collect IP addresses, device identifiers, interactions and diagnostics for advertising, analytics and fraud prevention. See [Google’s description of the ads SDK](https://developers.google.com/admob/android/privacy/play-data-disclosure) and [Google’s privacy policy](https://policies.google.com/privacy).
 
-## 4. Local Storage
-- **On-Device Data:** Playlists, bookmarks, and playback progress are stored securely and exclusively **locally on your device**. No user data is sent to or stored on external servers.
+## Keeping and deleting data
 
----
+ArcWave keeps library data on your device between sessions. To remove a bookmark, open **Bookmarks** and choose **Delete**. Removing a track from the queue can delete the associated audio file. Keep a separate copy of recordings you want to preserve.
 
-## 5. Children’s Privacy
-ArcWave does not knowingly collect any personal information from children under the age of 13. Since the app does not collect personal data from any users, it is safe for all ages.
+To remove remaining local app data, clear ArcWave’s storage on Android or delete the app on iOS. Device backups and files held by cloud providers are managed separately through those services.
 
----
+## Children’s privacy
 
-## 6. Changes to This Privacy Policy
-We may update our Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.
+We do not knowingly collect personal information from children under 13. A parent or guardian can raise a concern using the contact link below without posting a child’s personal details.
 
----
+## Contact and changes
 
-## 7. Contact Us
-If you have any questions or suggestions about our Privacy Policy, please visit our [GitHub Support Repository](https://github.com/SeanKelly369/ArcWave-Support).
+For privacy questions, contact Sean Kelly through [ArcWave Support on GitHub](https://github.com/SeanKelly369/ArcWave-Support/issues). **Issues are public.** Please leave out personal details, private files and listening history. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) applies when you use GitHub.
+
+We will post changes on this page and update the effective date.
